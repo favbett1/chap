@@ -6,7 +6,7 @@
     <title>GOVbet — Демо букмекер та казино</title>
     <meta
       name="description"
-      content="GOVbet — демо букмекерський сайт із космічним дизайном, live-лінією, слотами та плавними переходами."
+      content="GOVbet — демо букмекерський сайт із космічним дизайном, live-лінією, популярними слотами та плавними переходами."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -45,15 +45,15 @@
           <p class="pill">ДЕМО-ПЛАТФОРМА • ТІЛЬКИ ДЛЯ ПРЕЗЕНТАЦІЇ</p>
           <h1>Космічний беттінг нового покоління — <span>GOVbet</span></h1>
           <p>
-            Ставки на спорт, live-коефіцієнти, сотні слотів та VIP-бонуси в одному smooth-інтерфейсі.
-            Швидко, ефектно, без зайвого шуму.
+            Ставки на спорт, live-коефіцієнти, топові слоти та бонуси в одному інтерфейсі з плавними
+            анімаціями.
           </p>
           <div class="cta">
             <a class="primary" href="#sports">Почати гру</a>
-            <a class="ghost" href="#slots">Дивитися слоти</a>
+            <a class="ghost" href="#slots">Слот-лобі</a>
           </div>
           <div class="stats">
-            <article><strong>500+</strong><span>Слотів</span></article>
+            <article><strong id="slots-count">0</strong><span>Популярних слотів</span></article>
             <article><strong>1200+</strong><span>Подій щодня</span></article>
             <article><strong>24/7</strong><span>Підтримка</span></article>
           </div>
@@ -61,26 +61,14 @@
 
         <aside class="bet-slip reveal delay-1">
           <h2>Купон</h2>
-          <div class="slip-row">
-            <span>Real Madrid — Barcelona</span>
-            <strong>1.95</strong>
-          </div>
-          <div class="slip-row">
-            <span>Man City — Arsenal</span>
-            <strong>2.20</strong>
-          </div>
-          <div class="slip-row">
-            <span>Jokic 25+ points</span>
-            <strong>1.70</strong>
-          </div>
+          <div class="slip-row"><span>Real Madrid — Barcelona</span><strong>1.95</strong></div>
+          <div class="slip-row"><span>Man City — Arsenal</span><strong>2.20</strong></div>
+          <div class="slip-row"><span>Jokic 25+ points</span><strong>1.70</strong></div>
           <label>
             Сума ставки
             <input type="number" value="500" min="10" />
           </label>
-          <div class="total">
-            <span>Потенційний виграш</span>
-            <strong>₴3,646</strong>
-          </div>
+          <div class="total"><span>Потенційний виграш</span><strong>₴3,646</strong></div>
           <button class="primary full">Зробити ставку (демо)</button>
         </aside>
       </section>
@@ -95,27 +83,22 @@
             <p>Ліга Чемпіонів</p>
             <h3>PSG vs Bayern</h3>
             <div class="odds">
-              <button>1 <span>2.30</span></button>
-              <button>X <span>3.40</span></button>
-              <button>2 <span>2.85</span></button>
+              <button>1 <span>2.30</span></button><button>X <span>3.40</span></button
+              ><button>2 <span>2.85</span></button>
             </div>
           </article>
           <article class="card glass reveal delay-1">
             <p>Premier League</p>
             <h3>Chelsea vs Liverpool</h3>
             <div class="odds">
-              <button>1 <span>2.90</span></button>
-              <button>X <span>3.35</span></button>
-              <button>2 <span>2.45</span></button>
+              <button>1 <span>2.90</span></button><button>X <span>3.35</span></button
+              ><button>2 <span>2.45</span></button>
             </div>
           </article>
           <article class="card glass reveal delay-2">
             <p>UFC Main Event</p>
             <h3>Pereira vs Adesanya</h3>
-            <div class="odds">
-              <button>P1 <span>1.88</span></button>
-              <button>P2 <span>1.95</span></button>
-            </div>
+            <div class="odds"><button>P1 <span>1.88</span></button><button>P2 <span>1.95</span></button></div>
           </article>
         </div>
       </section>
@@ -127,50 +110,41 @@
         </div>
         <div class="live-board">
           <article class="live-item reveal">
-            <div>
-              <p>NBA • Q4 07:32</p>
-              <h3>Lakers 98 : 95 Celtics</h3>
-            </div>
-            <div class="live-odds">
-              <button>1.60</button><button>2.50</button>
-            </div>
+            <div><p>NBA • Q4 07:32</p><h3>Lakers 98 : 95 Celtics</h3></div>
+            <div class="live-odds"><button>1.60</button><button>2.50</button></div>
           </article>
           <article class="live-item reveal delay-1">
-            <div>
-              <p>CS2 • Map 2</p>
-              <h3>NAVI 8 : 10 G2</h3>
-            </div>
-            <div class="live-odds">
-              <button>1.72</button><button>2.05</button>
-            </div>
+            <div><p>CS2 • Map 2</p><h3>NAVI 8 : 10 G2</h3></div>
+            <div class="live-odds"><button>1.72</button><button>2.05</button></div>
           </article>
           <article class="live-item reveal delay-2">
-            <div>
-              <p>Tennis • 2nd Set</p>
-              <h3>Swiatek 4 : 3 Sabalenka</h3>
-            </div>
-            <div class="live-odds">
-              <button>1.40</button><button>3.10</button>
-            </div>
+            <div><p>Tennis • 2nd Set</p><h3>Swiatek 4 : 3 Sabalenka</h3></div>
+            <div class="live-odds"><button>1.40</button><button>3.10</button></div>
           </article>
         </div>
       </section>
 
       <section id="slots" class="section">
         <div class="section-title reveal">
-          <h2>Слоти та казино</h2>
+          <h2>Топові слоти казино</h2>
           <a href="#">Відкрити лобі →</a>
         </div>
-        <div class="cards slot-grid">
-          <article class="slot-card glass reveal"><h3>Starburst</h3><p>NetEnt • RTP 96.1%</p></article>
-          <article class="slot-card glass reveal delay-1"><h3>Book of Dead</h3><p>Play'n GO • RTP 96.2%</p></article>
-          <article class="slot-card glass reveal delay-2"><h3>Sweet Bonanza</h3><p>Pragmatic • RTP 96.5%</p></article>
-          <article class="slot-card glass reveal"><h3>Gates of Olympus</h3><p>Pragmatic • RTP 96.5%</p></article>
-          <article class="slot-card glass reveal delay-1"><h3>Wolf Gold</h3><p>Pragmatic • RTP 96.0%</p></article>
-          <article class="slot-card glass reveal delay-2"><h3>Fruit Party</h3><p>Pragmatic • RTP 96.4%</p></article>
-          <article class="slot-card glass reveal"><h3>Big Bass Splash</h3><p>Pragmatic • RTP 96.7%</p></article>
-          <article class="slot-card glass reveal delay-1"><h3>Wanted Dead or a Wild</h3><p>Hacksaw • RTP 96.4%</p></article>
+
+        <div class="slots-controls glass reveal">
+          <label>
+            Пошук
+            <input id="slot-search" type="search" placeholder="Наприклад: Bonanza, Gates, Buffalo..." />
+          </label>
+          <label>
+            Провайдер
+            <select id="provider-filter">
+              <option value="all">Усі провайдери</option>
+            </select>
+          </label>
+          <span id="slots-result" class="result-pill">0 слотів</span>
         </div>
+
+        <div id="slots-grid" class="cards slot-grid"></div>
       </section>
 
       <section id="promo" class="section promos">
@@ -188,15 +162,13 @@
 
       <section id="faq" class="section glass faq">
         <h2 class="reveal">FAQ</h2>
-        <details class="reveal"><summary>Чи це реальний букмекер?</summary><p>Ні, це демо-концепт для презентації дизайну та структури платформи GOVbet.</p></details>
-        <details class="reveal delay-1"><summary>Чи всі ігри справжні?</summary><p>Ні. Назви слотів та коефіцієнти показані як приклад інтерфейсу.</p></details>
-        <details class="reveal delay-2"><summary>Є мобільна версія?</summary><p>Так, лендінг адаптований для смартфонів і планшетів.</p></details>
+        <details class="reveal"><summary>Чи це реальний букмекер?</summary><p>Ні, це демо-концепт для презентації дизайну та структури GOVbet.</p></details>
+        <details class="reveal delay-1"><summary>Чи всі ігри справжні?</summary><p>Ні. Це демо-лобі з реалістичними назвами популярних слотів.</p></details>
+        <details class="reveal delay-2"><summary>Є мобільна версія?</summary><p>Так, інтерфейс адаптований для смартфонів і планшетів.</p></details>
       </section>
     </main>
 
-    <footer>
-      <p>© 2026 GOVbet. Демо-версія дизайну букмекерсько-казино платформи.</p>
-    </footer>
+    <footer><p>© 2026 GOVbet. Демо-версія букмекерсько-казино платформи.</p></footer>
 
     <script src="script.js"></script>
   </body>
